@@ -54,7 +54,3 @@ Open `index.html` in a browser. There is nothing to install and no network conne
 - One self-contained HTML file with inline CSS and JavaScript. No build step, external libraries or network calls.
 - Tiers and flags are derived at load time by a small rules module; they are not stored with the contracts.
 - A built-in self-check runs on load. To see the results, open the browser console and run `ContractAgentTests.run()`.
-
-## Credits
-
-MBAP 486 project team: _add names here_.
